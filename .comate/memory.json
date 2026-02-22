@@ -1,0 +1,7 @@
+[
+  {
+    "topic": "Project Technology Stack",
+    "memory_to_store": "用户要求构建离线狼人杀自动上帝Web应用，技术栈：Vue 3 + TypeScript + Vite (前端)，Node.js + Socket.io + TypeScript (后端)，移动端优先设计，需要支持WebSocket实时通信和音频播放功能",
+    "memory_id": "39de"
+  }
+]

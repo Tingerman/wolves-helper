@@ -1,0 +1,1 @@
+**Werewolf Auto God Assistant** 🐺 - A modern web-based moderator for offline werewolf games. Automates role assignment, night phase management, and game progression with real-time synchronization. Features 20+ roles, preset game boards, and immersive audio guidance. Built with Vue 3 + Node.js + Socket.io for seamless gameplay. Perfect for in-person werewolf sessions!
